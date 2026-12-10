@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630" fill="none">
+  <rect width="1200" height="630" fill="#090D16" />
+  <rect x="64" y="64" width="1072" height="502" rx="20" fill="#111827" stroke="#1E293B" stroke-width="2" />
+  <ellipse cx="148" cy="154" rx="34" ry="13" stroke="#3B82F6" stroke-width="4" />
+  <path d="M114 154v26c0 7.2 15.2 13 34 13s34-5.8 34-13v-26" stroke="#3B82F6" stroke-width="4" />
+  <path d="M114 180v26c0 7.2 15.2 13 34 13s34-5.8 34-13v-26" stroke="#60A5FA" stroke-width="4" />
+  <text x="114" y="300" fill="#F8FAFC" font-family="system-ui, -apple-system, sans-serif" font-size="60" font-weight="700">SQL Revision Lab</text>
+  <text x="114" y="362" fill="#94A3B8" font-family="system-ui, -apple-system, sans-serif" font-size="28">Interactive SQL Curriculum · Live SQLite Practice Studio</text>
+  <text x="114" y="446" fill="#60A5FA" font-family="monospace" font-size="22">SELECT mastery FROM 10_modules WHERE practice = 'hands_on';</text>
+  <text x="114" y="514" fill="#64748B" font-family="system-ui, -apple-system, sans-serif" font-size="20">10 Modules · 30 Validated Exercises · Timed Mock Interviews · Progress Analytics</text>
+</svg>
